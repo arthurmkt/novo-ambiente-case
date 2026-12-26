@@ -1,0 +1,380 @@
+{
+ "meta": {
+  "vigencia": "a partir de 04/01/2027",
+  "regras": [
+   [
+    "Vigência a partir de 04/01/2027; substitui a tabela nº 26",
+    "Coluna Vigência preenchida em todas as linhas"
+   ],
+   [
+    "Preços em R$ por unidade, sem IPI (5% destacado na nota fiscal)",
+    "Coluna Preço é sem IPI; IPI não somado"
+   ],
+   [
+    "Entrega na cidade do Rio de Janeiro; outras cidades com frete cotado à parte",
+    "Não afeta o preço de lista; fica como regra comercial"
+   ],
+   [
+    "Tecido do cliente (COM): preço da Grade 1 + 8%; cliente envia 10% a mais de tecido",
+    "Não gera linha; cálculo disponível ao montar proposta (Grade 1 x 1,08)"
+   ],
+   [
+    "Desconto de 3% para pagamento à vista; 30% de sinal; produção em 45 dias úteis",
+    "Regra comercial, fora da planilha de preços"
+   ],
+   [
+    "Correções valem sobre os valores impressos",
+    "CAM-01 Couro = 7.940,00 (impresso 7.490,00); ALE-65 volta a 1.650,00 após 31/01/2027; QUA-45 Travertino sai de linha em 31/03/2027"
+   ],
+   [
+    "Preço promocional com data (asterisco)",
+    "Duas linhas para o mesmo item, cada uma com a sua vigência"
+   ],
+   [
+    "Traço (—) = não oferecido; 'sob consulta' = sem preço",
+    "Linha mantida com status e preço vazio, nunca zero"
+   ]
+  ]
+ },
+ "registros": [
+  {
+   "pagina": 4,
+   "codigo": "BAS-180",
+   "produto": "Mesa de jantar Basalto",
+   "config": "",
+   "medidas": "180 × 90 × 76",
+   "variacao": "Freijó",
+   "preco": 6850.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "BAS-180",
+   "produto": "Mesa de jantar Basalto",
+   "config": "",
+   "medidas": "180 × 90 × 76",
+   "variacao": "Nogueira",
+   "preco": 7320.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "BAS-180",
+   "produto": "Mesa de jantar Basalto",
+   "config": "",
+   "medidas": "180 × 90 × 76",
+   "variacao": "Laca off-white",
+   "preco": 6240.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "BAS-220",
+   "produto": "Mesa de jantar Basalto",
+   "config": "",
+   "medidas": "220 × 100 × 76",
+   "variacao": "Freijó",
+   "preco": 8190.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "BAS-220",
+   "produto": "Mesa de jantar Basalto",
+   "config": "",
+   "medidas": "220 × 100 × 76",
+   "variacao": "Nogueira",
+   "preco": 8760.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "BAS-220",
+   "produto": "Mesa de jantar Basalto",
+   "config": "",
+   "medidas": "220 × 100 × 76",
+   "variacao": "Laca off-white",
+   "preco": 7450.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "SAL-01",
+   "produto": "Cadeira Sálvia",
+   "config": "",
+   "medidas": "48 × 55 × 82",
+   "variacao": "Freijó, tecido Grade 1",
+   "preco": 1890.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "SAL-01",
+   "produto": "Cadeira Sálvia",
+   "config": "",
+   "medidas": "48 × 55 × 82",
+   "variacao": "Freijó, tecido Grade 2",
+   "preco": 2040.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "SAL-01",
+   "produto": "Cadeira Sálvia",
+   "config": "",
+   "medidas": "48 × 55 × 82",
+   "variacao": "Freijó, couro",
+   "preco": 2380.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "SAL-01",
+   "produto": "Cadeira Sálvia",
+   "config": "",
+   "medidas": "48 × 55 × 82",
+   "variacao": "Nogueira, tecido Grade 1",
+   "preco": 1990.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "SAL-01",
+   "produto": "Cadeira Sálvia",
+   "config": "",
+   "medidas": "48 × 55 × 82",
+   "variacao": "Nogueira, tecido Grade 2",
+   "preco": 2140.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "SAL-01",
+   "produto": "Cadeira Sálvia",
+   "config": "",
+   "medidas": "48 × 55 × 82",
+   "variacao": "Nogueira, couro",
+   "preco": 2480.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "QUA-45",
+   "produto": "Mesa lateral Quartzo",
+   "config": "",
+   "medidas": "Ø 45 × 55",
+   "variacao": "Mármore branco",
+   "preco": 2480.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "QUA-45",
+   "produto": "Mesa lateral Quartzo",
+   "config": "",
+   "medidas": "Ø 45 × 55",
+   "variacao": "Mármore Marquina",
+   "preco": 2690.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "QUA-45",
+   "produto": "Mesa lateral Quartzo",
+   "config": "",
+   "medidas": "Ø 45 × 55",
+   "variacao": "Travertino",
+   "preco": 2350.0,
+   "status": "SAI DE LINHA",
+   "obs": "Preço impresso sem centavos ('R$ 2.350'); lido como 2.350,00, confirmar formato. Sai de linha em 31/03/2027; pedidos aceitos até essa data (p.4, correções)."
+  },
+  {
+   "pagina": 4,
+   "codigo": "ALE-65",
+   "produto": "Banqueta Alecrim",
+   "config": "Assento a 65 cm (balcão)",
+   "medidas": "",
+   "variacao": "Freijó",
+   "preco": 1390.0,
+   "status": "PROMOÇÃO",
+   "obs": "Promoção para pedidos até 31/01/2027 (preço cheio R$ 1.650,00 riscado no PDF).",
+   "vigencia": "04/01/2027 a 31/01/2027"
+  },
+  {
+   "pagina": 4,
+   "codigo": "ALE-65",
+   "produto": "Banqueta Alecrim",
+   "config": "Assento a 65 cm (balcão)",
+   "medidas": "",
+   "variacao": "Freijó",
+   "preco": 1650.0,
+   "status": "APÓS PROMOÇÃO",
+   "obs": "Volta a R$ 1.650,00 depois de 31/01/2027 (p.4, correções).",
+   "vigencia": "a partir de 01/02/2027"
+  },
+  {
+   "pagina": 4,
+   "codigo": "ALE-65",
+   "produto": "Banqueta Alecrim",
+   "config": "Assento a 65 cm (balcão)",
+   "medidas": "",
+   "variacao": "Preto fosco",
+   "preco": 1480.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "ALE-75",
+   "produto": "Banqueta Alecrim",
+   "config": "Assento a 75 cm (bar)",
+   "medidas": "",
+   "variacao": "Freijó",
+   "preco": 1720.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "ALE-75",
+   "produto": "Banqueta Alecrim",
+   "config": "Assento a 75 cm (bar)",
+   "medidas": "",
+   "variacao": "Preto fosco",
+   "preco": 1560.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "ARD-160",
+   "produto": "Aparador Ardósia",
+   "config": "",
+   "medidas": "160 × 45 × 80",
+   "variacao": "Freijó",
+   "preco": 5980.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "ARD-160",
+   "produto": "Aparador Ardósia",
+   "config": "",
+   "medidas": "160 × 45 × 80",
+   "variacao": "Nogueira",
+   "preco": 6420.0,
+   "status": "OK",
+   "obs": ""
+  },
+  {
+   "pagina": 4,
+   "codigo": "ARD-160",
+   "produto": "Aparador Ardósia",
+   "config": "",
+   "medidas": "160 × 45 × 80",
+   "variacao": "Laca colorida",
+   "preco": null,
+   "status": "SOB CONSULTA",
+   "obs": "Sem preço na tabela."
+  },
+  {
+   "pagina": 5,
+   "codigo": "JUC-01",
+   "produto": "Poltrona Juçara",
+   "config": "",
+   "medidas": "80 × 85 × 90",
+   "variacao": "Grade 1 (linho misto e algodão)",
+   "preco": 5290.0,
+   "status": "OK",
+   "obs": "Lançamento 2027; página escaneada, lida por visão.",
+   "fonte": "visão (página escaneada)"
+  },
+  {
+   "pagina": 5,
+   "codigo": "JUC-01",
+   "produto": "Poltrona Juçara",
+   "config": "",
+   "medidas": "80 × 85 × 90",
+   "variacao": "Grade 2 (bouclé e chenille)",
+   "preco": 5640.0,
+   "status": "OK",
+   "obs": "Lançamento 2027; página escaneada, lida por visão.",
+   "fonte": "visão (página escaneada)"
+  },
+  {
+   "pagina": 5,
+   "codigo": "JUC-01",
+   "produto": "Poltrona Juçara",
+   "config": "",
+   "medidas": "80 × 85 × 90",
+   "variacao": "Grade 3 (veludo)",
+   "preco": 6180.0,
+   "status": "OK",
+   "obs": "Lançamento 2027; página escaneada, lida por visão.",
+   "fonte": "visão (página escaneada)"
+  },
+  {
+   "pagina": 5,
+   "codigo": "JUC-01",
+   "produto": "Poltrona Juçara",
+   "config": "",
+   "medidas": "80 × 85 × 90",
+   "variacao": "Grade 4 (linho puro)",
+   "preco": null,
+   "status": "INDISPONÍVEL",
+   "obs": "Traço na tabela: não oferecido nesta grade.",
+   "fonte": "visão (página escaneada)"
+  },
+  {
+   "pagina": 5,
+   "codigo": "JUC-01",
+   "produto": "Poltrona Juçara",
+   "config": "",
+   "medidas": "80 × 85 × 90",
+   "variacao": "Couro natural semianilina",
+   "preco": 7350.0,
+   "status": "OK",
+   "obs": "Lançamento 2027; página escaneada, lida por visão.",
+   "fonte": "visão (página escaneada)"
+  },
+  {
+   "pagina": 5,
+   "codigo": "CAL-01",
+   "produto": "Mesa de centro Calcário",
+   "config": "",
+   "medidas": "100 × 60 × 35",
+   "variacao": "Freijó",
+   "preco": 3780.0,
+   "status": "OK",
+   "obs": "Lançamento 2027; página escaneada, lida por visão.",
+   "fonte": "visão (página escaneada)"
+  },
+  {
+   "pagina": 5,
+   "codigo": "CAL-01",
+   "produto": "Mesa de centro Calcário",
+   "config": "",
+   "medidas": "100 × 60 × 35",
+   "variacao": "Travertino",
+   "preco": 4250.0,
+   "status": "OK",
+   "obs": "Lançamento 2027; página escaneada, lida por visão.",
+   "fonte": "visão (página escaneada)"
+  }
+ ]
+}
